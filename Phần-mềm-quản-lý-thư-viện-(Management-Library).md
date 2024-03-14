@@ -10,9 +10,9 @@ Chữ ký:An
 
 2.Vũ Đức Hiếu(MinatoPeko)
 
-ID:
+ID:23010226
 
-Chữ ký:
+Chữ ký:Peko
 
 # Bài tập lớn: Bài 03
 Nội dung:
