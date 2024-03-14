@@ -33,3 +33,7 @@ Yêu cầu:
 - Sinh viên có thể thêm các chức năng vào chương trình để ứng dụng phong phú hơn bằng cách tìm hiểu về bài toán quản lý thư viện (tùy chọn).
 # 1. Sơ đồ khối yêu cầu
 ## 1.1 UML Component Diagram
+![image](https://github.com/AlexCrisTin/Project/assets/160729329/b1679c9a-b4f2-42c6-8711-8ce9a9539246)
+## 1.2 UML Sequence Diagram
+![image](https://github.com/AlexCrisTin/Project/assets/160729329/1d272aac-2b45-4534-aa78-8875866f0a05)
+
