@@ -36,4 +36,5 @@ Yêu cầu:
 ![image](https://github.com/AlexCrisTin/Project/assets/160729329/b1679c9a-b4f2-42c6-8711-8ce9a9539246)
 ## 1.2 UML Sequence Diagram
 ![image](https://github.com/AlexCrisTin/Project/assets/160729329/1d272aac-2b45-4534-aa78-8875866f0a05)
-# Java FX Daily update
+# Java FX update
+# 1
